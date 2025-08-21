@@ -1,0 +1,163 @@
+/* Default Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    outline: none;
+    color: #F5F5F5;
+}
+
+html {
+ font-size: 62.5%;
+}
+body {
+    background-color:#0B0B0B;
+}
+/* End of Default Styles */
+
+/* Container */
+.Container {
+    width: 100%;
+    height: 100%;
+    overflow-x: hidden;
+}
+
+/* Navigation */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 10;
+    width: 100%;
+    height: 5rem;
+    padding: 0 6rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* border-bottom-color: #1E1E1E; */
+    /* border-bottom: 0.1rem solid #F5F5F5; */
+}
+.navbarcontainer {
+    border-bottom: 0.1rem solid #F5F5F5;
+    border: 5px;
+}
+.navbar h4 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    
+}
+
+/* Nav items */
+.nav-items {
+    width: 60%;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.nav-item {
+    list-style: none;
+    text-transform: uppercase;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+.navbar button {
+cursor: pointer;
+color:#0B0B0B;
+background-color: #16C784;
+border-radius: 4rem;
+width: 13rem;
+height: 4rem;
+border-top-color: #1E1E1E;
+transition: 0.8s;
+}
+
+.navbar button:hover {
+    transform: scale(1.11);
+    background-color: #1E1E1E;
+    border-top-color: #75c0a3;
+    border-left-color: #75c0a3;
+    border-bottom-color:#1E1E1E ;
+    border-right-color: #1E1E1E;
+    color: #F5F5F5;
+}
+/* End of Nav items */
+/* End of Navigation */
+
+/* Header */
+header {
+    width: 100%;
+    height: 100vh;
+    position: relative;
+}
+
+/* Banner */
+.banner{
+    background-color: none;
+    position: absolute;
+    top: 40%;
+    left: 1%;
+    z-index: 2;
+}
+
+.banner h1{
+    font-size: 5.5rem;
+    color: #F5F5F5;
+}
+
+.banner span {
+   color:#00FF85;
+
+}
+
+.banner h5{
+    color: #B3B3B3;
+    font-size: medium;
+    padding-bottom: 1rem;
+}
+
+.Get-Started-btn {
+    background-color: #16C784;
+    border-color: #1E1E1E;
+    border-radius: 4rem;
+    box-shadow: #00FF85;
+    width: 20rem;
+    height: 4rem;
+    left: 20%;
+    font-size: 2rem;
+    margin-top: 1rem;
+    cursor: pointer;
+    transition: 0.8s;
+}
+
+.Get-Started-btn:hover {
+  background-color: #F5F5F5;
+  color:#16C784;
+  border-color: #00FF85;
+  box-shadow: #00FF85;
+  transform: scale(1.1);
+}
+
+/* End of Banner */
+/* Backgrounds */
+.backgrounds div{
+    position: absolute;
+}
+
+.bg-main {
+    width: 80rem;
+    height: 100%;
+    background:radial-gradient(circle at center, transparent,  #16C784 0%, rgba(1, 50, 32, 0) 60%);
+    border-radius: 50%;
+    top: -45%;
+    left: 20%;
+}
+
+.backgrounds img {
+    height: 100vh;
+    z-index: 1;
+}
+/* Backgrounds */
+/* End of Header */
+/* End of Container */

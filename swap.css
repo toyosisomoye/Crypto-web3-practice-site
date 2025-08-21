@@ -1,0 +1,190 @@
+/* Default Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    outline: none;
+    color: #F5F5F5;
+}
+
+html {
+ font-size: 62.5%;
+}
+body {
+    background-color:#0B0B0B;
+}
+
+/* Removing form scroll */
+/* For WebKit browsers (Chrome, Safari, Edge) */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+}
+
+/* For Firefox */
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+/*  End of removing form scroll */
+/* End of Default Styles */
+
+.container {
+    position: relative;
+}
+/* Navigation */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 10;
+    width: 100%;
+    height: 5rem;
+    padding: 0 6rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* border-bottom-color: #1E1E1E; */
+    /* border-bottom: 0.1rem solid #F5F5F5; */
+}
+header {
+    /* border-bottom: #1E1E1E; */
+    border: 5px;
+    margin-bottom: 11rem;
+}
+.navbar h4 {
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+/* Nav items */
+.nav-items {
+    width: 60%;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.nav-item {
+    list-style: none;
+    text-transform: uppercase;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+.navbar button {
+cursor: pointer;
+color:#0B0B0B;
+background-color: #16C784;
+border-radius: 4rem;
+width: 13rem;
+height: 4rem;
+border-top-color: #1E1E1E;
+transition: 0.8s;
+}
+
+.navbar button:hover {
+    transform: scale(1.11);
+    background-color: #1E1E1E;
+    border-top-color: #75c0a3;
+    border-left-color: #75c0a3;
+    border-bottom-color:#1E1E1E ;
+    border-right-color: #1E1E1E;
+    color: #F5F5F5;
+}
+/* End of Nav items */
+/* End of Navigation */
+
+/* Page Heading */
+.swaphead {
+    font-size: 7rem;
+    align-self: center;
+    justify-self: center;
+    background: none;
+    margin-bottom: 2.5rem;
+}
+/* End of Page Heading */
+/* Swap form */
+.swap-card {
+  display: flex;
+  flex-direction: column;
+  border: 0.1rem solid #16C784;
+  background-color: #1E1E1E;
+  border-radius: 1.6rem;
+  padding: 1.6rem;
+  gap: 1.2rem;
+  width: 50%;
+  align-self: center;
+  justify-self: center;
+}
+
+.swap-section {
+    position: relative;
+    padding: 1.2rem;
+    border: 0.1rem solid #F5F5F5;
+    border-radius: 1.2rem;
+    background-color: #1E1E1E;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.swap-label {
+    opacity: 0.7;
+    font-size: 1.25rem;
+}
+
+.swap-input {
+    font-size: 1.5rem;
+    background: none;
+    border: none;
+    color: #F5F5F5;
+    outline: none;
+    width: 70%;
+}
+
+.swap-transfer {
+  opacity: 0.6;
+  font-size: 1.3rem; 
+}
+
+.coin-selector {
+    position: absolute;
+    right: 1.2rem;
+    top: 1rem;
+    background: #1E1E1E;
+    border: none;
+    border-radius: 0.8rem;
+    color: #F5F5F5;
+    cursor: pointer;
+    padding: 0.4rem 0.8rem;
+}
+
+.swapbtn {
+    align-self: center;
+    width: 4rem;
+    height: 4rem;
+    border: none;
+    border-radius: 50%;
+    background-color: #16C784;
+    color: #0B0B0B;
+    font-size: 1.1rem;
+    cursor: pointer;
+}
+
+.actionbtn {
+    width: 100%;
+    padding: 1.6rem;
+    border: none;
+    border-radius: 1.2rem;
+    background-color: #16C784;
+    cursor: pointer;
+}
+
+.actionbtn:hover {
+    background-color: #F5F5F5;
+    color: #16C784;
+    border-color: #16C784;
+}
+/* End of Swap form */
+
+
