@@ -4,58 +4,203 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="/css/style.css">
-    <title>Crypto website design</title>
+      <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <title> Crypto pc website layout </title>
 </head>
 <body>
-    <!-- Container -->
-     <div class="Container">
-        <!-- Navigation -->
-         <!-- Navigation items -->
-          <div class="navbarcontainer">
-          <nav class="navbar">
-            <a href="index.html">
-                <h4>Syscoin</h4>
-            </a>
-          <ul class="nav-items">
-            <li class="nav-item">About</li>
-            <li class="nav-item">
-                <a href="Swap.html"> Swap</a>
-            </li>
-            <li class="nav-item"> Community </li>
-          </ul>
-          <button> Connect Wallet </button>
-          </nav>
-          </div>
-          <!-- End of Navigation items -->
-         <!-- End of Navigation -->
-        <!-- Header -->
-         <header>
-            <!-- Banner -->
-             <div class="banner">
-                <div class="bannertxt">
-                <h1> ENDLESS <span>FUTURES</span>,</BR>
-                    POWERED BY BLOCKCHAIN.
-                </h1>
-                <h5> Exchange, Swap, Connect, and More!</h5>
-                <button class="Get-Started-btn">
-                    Get Started >
-                </button>
-                </div>
-             </div>
+    <div class="container">
+       <!-- Navigation side bar -->
+        <div class="sidebarcontainer">
+       <aside class="sidebar">
+          <!-- Logo -->
+           <div class="logo">
+            <i class="fa-solid fa-coins"></i>
+            <span>Syscoin</span>
+           </div>
+           <!-- End of Logo -->
+
+           <!-- Main Nav -->
+            <nav class="navigation">
+              <a href="#">
+              <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="M120-520v-320h320v320H120Zm0 400v-320h320v320H120Zm400-400v-320h320v320H520Zm0 400v-320h320v320H520ZM200-600h160v-160H200v160Zm400 0h160v-160H600v160Zm0 400h160v-160H600v160Zm-400 0h160v-160H200v160Zm400-400Zm0 240Zm-240 0Zm0-240Z"/></svg>
+                Overview
+              </a>
+               <a href="#">
+                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="m136-240-56-56 296-298 160 160 208-206H640v-80h240v240h-80v-104L536-320 376-480 136-240Z"/></svg>
+                 Trade
+              </a>
+               <a href="#">
+                <i class="fa-solid fa-arrow-right-arrow-left"></i>
+                 Swap
+              </a>
+               <a href="#" class="active" >
+                <i class="fa-solid fa-layer-group"></i>
+                 Pools
+              </a>
+               <a href="#">
+                <i class="fa-solid fa-chart-simple"></i>
+                 Analyctics
+              </a>
+               <a href="#">
+                <i class="fa-solid fa-users"></i>
+                 Community
+              </a>
+            </nav>
+            <!-- End of Main Nav -->
+           
+            <!-- Second Nav -->
+             <nav class="navigation2">
+              <a href="#"> <i class="fa-solid fa-message"></i> Support </a>
+              <a href="#"> <i class="fa-solid fa-gear"></i> Settings </a>
+             </nav>
              
-             <!-- End of Banner -->
+             <!-- End of Second Nav -->
+              <!-- Logout -->
+               <div class="logout">
+               <a href="#"> <i class="fa-solid fa-right-from-bracket"></i> Logout </a>
+               </div>
+               <!-- End of Logout -->
+        </aside>
+        </div>
+        <!-- End of Navigation Side bar -->
 
-             <!-- Backgrounds -->
-              <div class="backgrounds">
-                <div class="bg-main">ㅤ</div>
-            <!-- <img image-from-rawpixel-id-4218299-png.png" alt=""> -->
-                
+        <!-- Pools page -->
+         <div class="mainpoolscontainer">
+         <main class="main">
+          <div class="topbar">
+            <input type="text" placeholder="Search pools or tokens">
+          </div>
+
+          <div class="banner">
+            <h2>Earn yield on trading fees by providing liquidity</h2>
+          </div>
+
+          <section class="pools">
+            <h3>Pools</h3>
+            <table class="pool-table">
+              <thead>
+                <tr>
+                  <th>#</th>
+                  <th>Pool</th>
+                  <th>TVL</th>
+                  <th>Volume 24h</th>
+                  <th>Volume 7d</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>1</td>
+                  <td>USDT/ETH</td>
+                  <td>$397.04m</td>
+                  <td>$298.21m</td>
+                  <td>$653.36m</td>
+                </tr>
+                <tr>
+                  <td>2</td>
+                  <td>DAI/USDC</td>
+                  <td>$348.33m</td>
+                  <td>$526.39m</td>
+                  <td>$830.26m</td>
+                </tr>
+                  <tr>
+                  <td>3</td>
+                  <td>ETH/WBTC</td>
+                  <td>$257.36m</td>
+                  <td>$222.84m</td>
+                  <td>$522.24m</td>
+                </tr>
+                  <tr>
+                  <td>4</td>
+                  <td>FRAX/USDC</td>
+                  <td>$218.86m</td>
+                  <td>$104.26m</td>
+                  <td>$148.76m</td>
+                </tr>
+                  <tr>
+                  <td>5</td>
+                  <td>DAI/FRAX</td>
+                  <td>$82.00m</td>
+                  <td>$51.10m</td>
+                  <td>$70.18m</td>
+                </tr>
+              </tbody>
+            </table>
+          </section>
+         </main>
+         </div>
+      <div class="widgets">
+         <aside class="rightbar">
+          <div class="card add-liquidity">
+            <div class="liquidityheading">
+              <h3>Add liquidity</h3>
+             <svg xmlns="http://www.w3.org/2000/svg" height="21px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="m370-80-16-128q-13-5-24.5-12T307-235l-119 50L78-375l103-78q-1-7-1-13.5v-27q0-6.5 1-13.5L78-585l110-190 119 50q11-8 23-15t24-12l16-128h220l16 128q13 5 24.5 12t22.5 15l119-50 110 190-103 78q1 7 1 13.5v27q0 6.5-2 13.5l103 78-110 190-118-50q-11 8-23 15t-24 12L590-80H370Zm70-80h79l14-106q31-8 57.5-23.5T639-327l99 41 39-68-86-65q5-14 7-29.5t2-31.5q0-16-2-31.5t-7-29.5l86-65-39-68-99 42q-22-23-48.5-38.5T533-694l-13-106h-79l-14 106q-31 8-57.5 23.5T321-633l-99-41-39 68 86 64q-5 15-7 30t-2 32q0 16 2 31t7 30l-86 65 39 68 99-42q22 23 48.5 38.5T427-266l13 106Zm42-180q58 0 99-41t41-99q0-58-41-99t-99-41q-59 0-99.5 41T342-480q0 58 40.5 99t99.5 41Zm-2-140Z"/></svg>
+            </div>
+            <h4>Select Pair</h4>
+            <form >
+              <select name="Poolpair" class="Currency1">
+                 <option value="DOT">DOT</option>
+                 <option value="SOL">SOL</option>
+                 <option value="BTC">BTC</option>
+                 <option value="ETH">ETH</option>
+                 <option value="USDC">USDC</option>
+                 <option value="XRP">XRP</option>
+                 <option value="USDT">USDT</option>
+                 <option value="BNB">BNB</option>
+                 <option value="DOGE">DOGE</option>
+                 <option value="TRX">TRX</option>
+                 <option value="ADA">ADA</option>
+                 <option value="HYPE">HYPE</option>
+                 <option value="SUI">SUI</option>
+                 <option value="ETH">ETH</option>
+              </select>
+              <select name="Poolpair" class="Currency2">
+                <option value="ETH">ETH</option>
+                 <option value="DOT">DOT</option>
+                 <option value="SOL">SOL</option>
+                 <option value="BTC">BTC</option>
+                 <option value="ETH">ETH</option>
+                 <option value="USDC">USDC</option>
+                 <option value="XRP">XRP</option>
+                 <option value="USDT">USDT</option>
+                 <option value="BNB">BNB</option>
+                 <option value="DOGE">DOGE</option>
+                 <option value="TRX">TRX</option>
+                 <option value="ADA">ADA</option>
+                 <option value="HYPE">HYPE</option>
+                 <option value="SUI">SUI</option>
+              </select>
+            </form>
+            <div class="payfee">
+              <h5 >0.3% fee tier</h5>
+              <div class="percent">
+                <h5>62% select</h5>
               </div>
-              <!-- End of Backgrounds -->
-         </header>
-         <!-- End of Header -->
-     </div>
-     <!-- End of Container -->
+            </div>
+             <div class="deposit">
+        <label>Deposit Amounts</label>
+         <div class="input-group input-group1">
+         <input type="number" placeholder="0.00">
+         <span class="token">DOT</span>
+        </div>
+        <div class="input-group">
+         <input type="number" placeholder="0.00">
+         <span class="token">ETH</span>
+        </div>
+       </div>
 
-    </body>
+        <!-- Confirm Button -->
+       <button class="confirm-btn">Confirm</button>
+        </div>
+          </div>
+         </aside>
+        </div>
+        <!-- End of Pools Page -->
+    </div>
+</body>
 </html>
